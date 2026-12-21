@@ -25,4 +25,6 @@ Proyecto de análisis de datos orientado a identificar transacciones potencialme
 
 El cuaderno usa Python con pandas, NumPy, Matplotlib, seaborn y scikit-learn. Espera un archivo llamado `Fraudulent_E-Commerce_Transaction_Data_2.csv`. Ese nombre no coincide con los archivos del repositorio. Antes de ejecutar, comprueba el origen y formato del conjunto, y adapta la ruta de lectura. Revisa los datos identificativos antes de compartir cualquier salida.
 
+El cuaderno publicado contiene una salida tabular con valores de campos de IP y direcciones. Su procedencia y carácter ficticio están pendientes de verificar. Conviene revisar también el archivo de datos, la presentación y el historial antes de difundirlos.
+
 La selección de umbral debe validarse con un conjunto independiente. Las métricas del cuaderno no acreditan eficacia en producción.
