@@ -2,29 +2,26 @@
 
 # Detección de fraude en transacciones
 
-Proyecto de análisis de datos orientado a identificar transacciones potencialmente fraudulentas. El cuaderno explora variables, prepara los datos y compara modelos de regresión logística y Random Forest.
+Proyecto de análisis de datos para comparar modelos de clasificación de transacciones. El cuaderno explora variables, prepara los datos y compara regresión logística y Random Forest.
 
-## Contenido
+![Flujo de análisis y evaluación](flujo.svg)
+
+## Qué se estudia
+
+La evaluación utiliza precisión, exhaustividad, F1 y matrices de confusión. El cuaderno explora distintos umbrales sobre el conjunto de prueba y usa ese conjunto en la evaluación final. Para estimar el rendimiento con independencia, el umbral debe seleccionarse con datos de validación separados.
+
+## Archivos
 
 | Archivo | Función |
 |---|---|
-| [trabajo final.ipynb](trabajo%20final.ipynb) | Análisis exploratorio, preparación, entrenamiento y evaluación |
+| [trabajo final.ipynb](trabajo%20final.ipynb) | Exploración, preparación, entrenamiento y evaluación |
 | [Presentacion.pdf](Presentacion.pdf) | Presentación del trabajo |
 | [TRABAJO GRAFICAS.pbix](TRABAJO%20GRAFICAS.pbix) | Visualizaciones en Power BI |
-| [csv limpio trabajo.xls](csv%20limpio%20trabajo.xls) | Archivo de datos incluido en el repositorio |
+| [csv limpio trabajo.xls](csv%20limpio%20trabajo.xls) | Datos incluidos para revisión |
 
-## Método
+## Reproducción y privacidad
 
-1. Revisar valores ausentes, distribución de la clase y campos identificativos.
-2. Preparar variables temporales y categóricas.
-3. Separar entrenamiento y prueba con estratificación.
-4. Comparar modelos con precisión, exhaustividad, F1 y matrices de confusión.
-5. Explorar el efecto del umbral de clasificación.
+El cuaderno requiere pandas, NumPy, Matplotlib, seaborn y scikit-learn. Espera un archivo llamado Fraudulent_E-Commerce_Transaction_Data_2.csv. El nombre difiere del archivo incluido y habrá que revisar formato y ruta antes de ejecutarlo.
 
-## Ejecución y límites
+El cuaderno contiene una salida tabular con campos de direcciones e IP. Su procedencia y carácter ficticio siguen pendientes de verificar. Conviene revisar también el libro, la presentación y el historial antes de redistribuirlos. Las métricas del cuaderno no acreditan eficacia en producción.
 
-El cuaderno usa Python con pandas, NumPy, Matplotlib, seaborn y scikit-learn. Espera un archivo llamado `Fraudulent_E-Commerce_Transaction_Data_2.csv`. Ese nombre no coincide con los archivos del repositorio. Antes de ejecutar, comprueba el origen y formato del conjunto, y adapta la ruta de lectura. Revisa los datos identificativos antes de compartir cualquier salida.
-
-El cuaderno publicado contiene una salida tabular con valores de campos de IP y direcciones. Su procedencia y carácter ficticio están pendientes de verificar. Conviene revisar también el archivo de datos, la presentación y el historial antes de difundirlos.
-
-La selección de umbral debe validarse con un conjunto independiente. Las métricas del cuaderno no acreditan eficacia en producción.
